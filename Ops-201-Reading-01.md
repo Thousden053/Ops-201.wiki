@@ -5,6 +5,10 @@
 
 +  **Summary**
     + The article explains how to recover your OS to a previous point in time using a restore point.
+        +The article explains how to recover your OS to a previous point in time using a restore point.
+        + In control panel proceed to system.
+        + Open system protection, and click System Restore
+        + Choose your desired restore point, and allow the system to load into the previous state.    
     + It gives step by step instructions for Windows XP to 11
     + Using a restore point is very similar to a snapshot on a virtual machine. 
     + Although a restore is similar to a snapshot you should not use your personal pc for testing malware and rely on the restore point. 
