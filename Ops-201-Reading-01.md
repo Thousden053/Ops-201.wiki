@@ -11,4 +11,4 @@
 
     
 ## **Things I want to know more about**
-+ If a restore point contains a saved restore point that the previous state didn't have can you restore to the past restore point and restore even futher with the older restore point?
++ If a restore point contains a saved restore point that the previous state didn't have can you restore to the past restore point and restore even further with the older restore point?
