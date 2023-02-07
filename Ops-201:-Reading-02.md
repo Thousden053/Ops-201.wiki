@@ -15,4 +15,4 @@
     
 ## **Things I want to know more about**
 + Learning these tools would set me up for success.
-+ I want to be proficient in both VS code and Github that it boosts my effiency and quality of work I create.
++ I want to be proficient in both VS code and Github that it boosts my efficiency and quality of work I create.
