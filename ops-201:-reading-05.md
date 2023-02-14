@@ -17,5 +17,5 @@
     + SMB requires open ports, which could lead to security issues if they are not configured correctly.
     
 ## **Things I want to know more about**
-+  
++  Nothing at the moment
 + 
