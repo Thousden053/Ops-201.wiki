@@ -9,13 +9,12 @@
 
 +  **Summary**
     + Registry is a useful to change features you don't like about windwows
-    + 
-    
-    + 
+    + Allows you tailor windows how you like
+    + The average computer user doesn't know about or will never use registry.
     + 
     + 
     +  
     +  
     
 ## **Things I want to know more about**
-+ 
++ What other cool features can I have registry do for me?
