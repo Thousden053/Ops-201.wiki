@@ -1,4 +1,4 @@
-# **Workstation Deployment SOP**
+# **Imaging, Backup, and Recovery**
 
 [How to: Get started with Veeam Backup Free Edition](https://www.veeam.com/blog/how-to-get-started-with-veeam-backup-free-edition.html)
 
