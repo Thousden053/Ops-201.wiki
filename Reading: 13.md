@@ -19,4 +19,4 @@
     +  
     
 ## **Things I want to know more about**
-+ I plan on looking up how to use this to accomplish what pi hole does.
++ .
