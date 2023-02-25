@@ -15,8 +15,9 @@
     + Very important to have a reliable malware protection software on your computer.
     + Make sure the software is up to date, and ran frequently. Typically once a week.
     + 
+    
     +  
     +  
     
 ## **Things I want to know more about**
-+ I currently rely on Mac's secure enviornment, but looking into an anti-malware software.
++ I currently rely on Mac's secure enviornment, but looking into an anti-malware software. 
